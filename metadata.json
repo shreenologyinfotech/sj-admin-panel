@@ -1,0 +1,6 @@
+{
+  "name": "SJ AdminPanel - Laravel Package Studio",
+  "description": "An interactive development playground, visualizer, and code generator for the sjadminpanel Laravel 12 package, featuring BREAD builders, database managers, media managers, and clean SOLID PHP code generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
