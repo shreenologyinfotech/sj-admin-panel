@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SJ Admin Panel - Enterprise Laravel 12 Admin Suite
 
-# Run and deploy your AI Studio app
+A modern, highly extensible BREAD and administration panel system designed for Laravel 12 and PHP 8.2.
 
-This contains everything you need to run your app locally.
+## Installation
 
-View your app in AI Studio: https://ai.studio/apps/5a4151f8-0043-4aed-99f8-c4b12befb94d
+Install the package via Composer:
 
-## Run Locally
+```bash
+composer require sj/adminpanel
+```
 
-**Prerequisites:**  Node.js
+Execute the installation command to publish assets, configuration, views, run migrations, and seed default admin accounts:
 
+```bash
+php artisan sjadmin:install
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Credentials
+
+Default credentials established during seeding:
+- **Email**: `admin@example.com`
+- **Password**: `password`
+
+## Architecture Highlights
+1. **SOLID Principles**: Direct segregation of routers, form requests, policies, services, and repositories.
+2. **Repository Pattern**: Extracted base Eloquent wrappers to promote testability.
+3. **BREAD Builder**: Dynamic database-to-UI scaffolding modeled visually.
+4. **Theme customizers**: Full responsive blade structures supporting both Light & Dark modes, including RTL views.
